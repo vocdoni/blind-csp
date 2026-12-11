@@ -13,7 +13,7 @@ require (
 	github.com/klauspost/compress v1.19.1 // indirect
 	github.com/libp2p/go-reuseport v0.4.0 // indirect
 	github.com/messagebird/go-rest-api/v7 v7.1.0
-	github.com/nyaruka/phonenumbers v1.2.2
+	github.com/nyaruka/phonenumbers v1.8.1
 	github.com/spf13/pflag v1.0.6
 	github.com/spf13/viper v1.19.0
 	github.com/subosito/gotenv v1.6.0 // indirect
