@@ -10,7 +10,7 @@ require (
 	github.com/ethereum/go-ethereum v1.17.0
 	github.com/frankban/quicktest v1.14.6
 	github.com/google/uuid v1.6.0
-	github.com/klauspost/compress v1.19.1 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/libp2p/go-reuseport v0.4.0 // indirect
 	github.com/messagebird/go-rest-api/v7 v7.1.0
 	github.com/nyaruka/phonenumbers v1.2.2
